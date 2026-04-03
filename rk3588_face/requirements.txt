@@ -1,0 +1,21 @@
+# RK3588 Face Detection & Recognition Dependencies
+
+# RKNN dependencies (install on RK3588 target device)
+# rknn-toolkit-lite2 >= 2.0.0
+# rknn-runtime-lite2 >= 2.0.0
+
+# Core dependencies (install on development machine for model conversion)
+# rknn-toolkit2 >= 2.0.0
+
+# Common dependencies
+opencv-python>=4.8.0
+numpy>=1.24.0
+PyYAML>=6.0
+pillow>=10.0.0
+
+# Database
+# sqlite3 (built-in, no installation needed)
+
+# Optional: for model conversion (development only)
+# onnx>=1.14.0
+# onnxruntime>=1.16.0
